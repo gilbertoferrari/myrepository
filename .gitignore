@@ -1,0 +1,5 @@
+# ignorar arquivos criados pela IDE vscode
+
+.vscode/
+bin/
+lib/
